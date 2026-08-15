@@ -33,8 +33,6 @@ Proyecto de practicas · Universidad Nacional del Santa · Escuela Profesional d
 - [Instalación](#-instalación)
 - [Variables de Entorno](#-variables-de-entorno)
 - [Pruebas Automatizadas](#-pruebas-automatizadas)
-- [Documentación](#-documentación)
-- [Capturas del Sistema](#-capturas-del-sistema)
 - [Autor](#-autor)
 
 ---
@@ -248,17 +246,6 @@ El backend cuenta con **~40 pruebas de integración** (Pest 3) sobre autenticaci
 cd backend-api
 php artisan test
 ```
-
-## 📚 Documentación
-
-| Documento | Contenido |
-|---|---|
-| 📘 **Manual de Usuario** | Guía de uso paso a paso para cada rol del sistema |
-| 📗 **Manual Técnico** | Arquitectura, base de datos, API, seguridad, despliegue y mantenimiento |
-
-## 🖼️ Capturas del Sistema
-
-> *(Espacio reservado para capturas de pantalla del sistema en funcionamiento — Login, Dashboard, Buscar Actas, Subir Acta)*
 
 ## 👨‍🎓 Autor
 
