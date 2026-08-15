@@ -5,7 +5,7 @@
 
 *Diseño e Implementación de un Sistema de Información para la Gestión y Consulta de Actas de Estudio*
 
-Proyecto de tesis · Universidad Nacional del Santa · Escuela Profesional de Ingeniería de Sistemas e Informática
+Proyecto de practicas · Universidad Nacional del Santa · Escuela Profesional de Ingeniería de Sistemas e Informática
 
 <br/>
 
