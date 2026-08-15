@@ -256,6 +256,9 @@ php artisan test
 | 📘 **Manual de Usuario** | Guía de uso paso a paso para cada rol del sistema |
 | 📗 **Manual Técnico** | Arquitectura, base de datos, API, seguridad, despliegue y mantenimiento |
 
+## 🖼️ Capturas del Sistema
+
+> *(Espacio reservado para capturas de pantalla del sistema en funcionamiento — Login, Dashboard, Buscar Actas, Subir Acta)*
 
 ## 👨‍🎓 Autor
 
