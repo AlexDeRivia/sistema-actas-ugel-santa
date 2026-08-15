@@ -262,7 +262,7 @@ php artisan test
 
 ## 👨‍🎓 Autor
 
-Proyecto de tesis de bachiller — Ingeniería de Sistemas e Informática
+Alex Alcantara Zuñiga — Ingeniería de Sistemas e Informática
 **Universidad Nacional del Santa**
 
 ---
