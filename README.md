@@ -186,7 +186,6 @@ proyecto-actas-ugel/
         └── routes/
 ```
 
-> 📄 Estructura detallada y explicación de cada componente en el **[Manual Técnico](#-documentación)**.
 
 ## 🚀 Instalación
 
