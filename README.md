@@ -225,7 +225,7 @@ La aplicación queda disponible en `http://localhost:5173`, consumiendo la API e
 | Operador | `operador@ugel.gob.pe` | `password123` |
 | Consultor | `consultor@ugel.gob.pe` | `password123` |
 
-## ⚙️ Variables de Entorno
+## Variables de Entorno
 
 Variables clave del `.env` del backend, específicas de este proyecto:
 
