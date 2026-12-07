@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📋 Sistema de Gestión y Consulta de Actas de Estudio
+# Sistema de Gestión y Consulta de Actas de Estudio
 ### UGEL Santa — Ministerio de Educación del Perú
 
 *Diseño e Implementación de un Sistema de Información para la Gestión y Consulta de Actas de Estudio*
@@ -21,7 +21,7 @@ Proyecto de practicas · Universidad Nacional del Santa · Escuela Profesional d
 
 ---
 
-## 📖 Índice
+## Índice
 
 - [Descripción del Proyecto](#-descripción-del-proyecto)
 - [¿Por qué este sistema?](#-por-qué-este-sistema)
@@ -37,36 +37,36 @@ Proyecto de practicas · Universidad Nacional del Santa · Escuela Profesional d
 
 ---
 
-## 📌 Descripción del Proyecto
+## Descripción del Proyecto
 
 Sistema de información desarrollado para la **UGEL Santa** que centraliza la indexación, búsqueda y consulta digital de las **actas consolidadas de evaluación** de las instituciones educativas de su jurisdicción, reemplazando el proceso manual de búsqueda en archivos físicos y carpetas digitales dispersas.
 
 El sistema está construido como una **API REST desacoplada** (Laravel 11) consumida por una **aplicación de página única — SPA** (React 19), con autenticación basada en sesión mediante **Laravel Sanctum**.
 
-## 🎯 ¿Por qué este sistema?
+## ¿Por qué este sistema?
 
 > *"El técnico bajaba al sótano o almacén entre polvo, buscaba en cajas por horas... el ciudadano esperaba días por un certificado."*
 
 Antes de digitalizarse, localizar un acta antigua en la UGEL Santa podía tomar horas o días. Este sistema reduce ese tiempo a segundos, preserva el patrimonio documental evitando el deterioro físico de las actas al minimizar su manipulación, y **cierra un ciclo de retroalimentación real**: cuando alguien busca un acta que aún no existe en el sistema, la búsqueda queda registrada automáticamente para que el área de Archivo priorice su digitalización.
 
-## ✨ Características Principales
+## Características Principales
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**📥 Indexación Inteligente**
+**Indexación Inteligente**
 - Autocompletado de metadatos leyendo el propio PDF
 - Sugerencias de instituciones ya registradas
 - Validación de grado según nivel educativo **y modalidad** (EBR, EBE, EBA, EAD), respetando la estructura real del MINEDU
 - Detección proactiva de duplicados
 
-**🔍 Búsqueda Avanzada**
+**Búsqueda Avanzada**
 - Filtros combinados en tiempo real
 - Visor de PDF integrado (zoom, rotación, impresión de página única)
 - Registro automático de búsquedas sin resultado
 
-**👥 Gestión de Usuarios**
+**Gestión de Usuarios**
 - 3 roles con permisos diferenciados
 - Autogestión de perfil y contraseña
 - Reactivación/desactivación de cuentas
@@ -74,18 +74,18 @@ Antes de digitalizarse, localizar un acta antigua en la UGEL Santa podía tomar 
 </td>
 <td width="50%" valign="top">
 
-**📊 Dashboard de Gestión**
+**Dashboard de Gestión**
 - KPIs con tendencias e indicadores
 - Gráficos de cobertura, distribución y velocidad de indexación
 - Ranking de productividad
 - Exportación a Excel y PDF con identidad institucional
 
-**🔒 Auditoría Completa**
+**Auditoría Completa**
 - Registro de accesos, impresiones y ediciones
 - Historial de cambios campo por campo
 - Cola de trabajo accionable
 
-**🎫 Soporte Interno**
+**Soporte Interno**
 - Solicitudes de ayuda con o sin sesión activa
 - Flujo de estados gestionado por el Administrador
 
@@ -93,9 +93,9 @@ Antes de digitalizarse, localizar un acta antigua en la UGEL Santa podía tomar 
 </tr>
 </table>
 
-## 👤 Roles del Sistema
+## Roles
 
-| Función | 🛡️ Administrador | 📤 Operador | 🔎 Consultor |
+| Función | Administrador | Operador | Consultor |
 |---|:---:|:---:|:---:|
 | Buscar y visualizar actas | ✅ | ✅ | ✅ |
 | Indexar y editar actas | ✅ | ✅ | ❌ |
@@ -104,7 +104,7 @@ Antes de digitalizarse, localizar un acta antigua en la UGEL Santa podía tomar 
 | Dashboard de gestión completo | ✅ | ❌ | ❌ |
 | Gestionar solicitudes de soporte | ✅ | ❌ | ❌ |
 
-## 🏗️ Arquitectura
+## Arquitectura
 
 Arquitectura **cliente-servidor desacoplada**: el backend (API REST) y el frontend (SPA) son aplicaciones independientes comunicadas exclusivamente por HTTP/JSON, con autenticación por sesión de cookie (Sanctum SPA), no por tokens.
 
@@ -128,7 +128,7 @@ graph LR
     API -- "PDFs indexados" --> FS
 ```
 
-## 🧰 Stack Tecnológico
+## Stack
 
 <table>
 <tr><th>Backend</th><th>Frontend</th></tr>
@@ -160,7 +160,7 @@ graph LR
 </tr>
 </table>
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 proyecto-actas-ugel/
@@ -187,7 +187,7 @@ proyecto-actas-ugel/
 ```
 
 
-## 🚀 Instalación
+## Instalación
 
 ### Requisitos previos
 
@@ -217,7 +217,7 @@ npm run dev
 
 La aplicación queda disponible en `http://localhost:5173`, consumiendo la API en `http://localhost:8000`.
 
-### 🔑 Credenciales de prueba (generadas por el seeder)
+### Credenciales de prueba (generadas por el seeder)
 
 | Rol | Correo | Contraseña |
 |---|---|---|
@@ -237,7 +237,7 @@ SANCTUM_STATEFUL_DOMAINS=localhost:5173
 FRONTEND_URL=http://localhost:5173
 ```
 
-## 🧪 Pruebas Automatizadas
+## Pruebas Automatizadas
 
 El backend cuenta con **~40 pruebas de integración** (Pest 3) sobre autenticación, control de acceso por rol, reglas de negocio de indexación y auditoría, ejecutadas contra una base de datos SQLite en memoria independiente.
 
@@ -246,7 +246,7 @@ cd backend-api
 php artisan test
 ```
 
-## 👨‍🎓 Autor
+## Autor
 
 Alex Alcantara Zuñiga — Ingeniería de Sistemas e Informática
 **Universidad Nacional del Santa**
